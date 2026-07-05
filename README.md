@@ -1,6 +1,6 @@
 # Oxford 3000™ İngilizce Kelime Çalışma Portalı (American English)
 
-Bu proje, Oxford Üniversitesi tarafından belirlenen ve İngilizce öğreniminde en önemli 3000 kelimeyi içeren **Oxford 3000** listesini interaktif olarak çalışmanızı sağlayan premium, cam morfizmli (glassmorphism) bir web portalıdır.
+Bu proje, **Emel Yılmaz** tarafından geliştirilmiştir. Oxford Üniversitesi tarafından belirlenen ve İngilizce öğreniminde en önemli 3000 kelimeyi içeren **Oxford 3000** listesini interaktif olarak çalışmanızı sağlayan premium, cam morfizmli (glassmorphism) bir web portalıdır.
 
 ## 🌟 Özellikler
 *   **Tamamı Çevrimdışı (Offline) Çalışma:** Hiçbir sunucu veya API anahtarı gerektirmeden doğrudan `index.html` dosyası üzerinden çalışır.
@@ -16,7 +16,7 @@ Projeyi bilgisayarınıza klonlayın veya indirin. Klasörün içindeki `index.h
 
 # Oxford 3000™ English Vocabulary Practice Portal (American English)
 
-An interactive, premium glassmorphism study portal for mastering the **Oxford 3000** vocabulary list (the most important 3,000 words in English).
+Developed by **Emel Yılmaz**. An interactive, premium glassmorphism study portal for mastering the **Oxford 3000** vocabulary list (the most important 3,000 words in English).
 
 ## 🌟 Features
 *   **Fully Offline:** Run it locally via `index.html` without needing any servers or API configurations.
